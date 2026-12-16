@@ -28,7 +28,7 @@ table th{
     margin: auto;
     padding: 10px; 
     min-height: 400px;
-    background-color: whitesmoke !important;
+    background-color: rgb(188, 212, 230) !important;
     justify-content: center;
     align-items: center;  
 }
@@ -38,7 +38,7 @@ table th{
     vertical-align: middle;
     font-size: 20px;
     font-weight: bold;
-    background-color: rgb(126, 169, 169);
+    background-color: rgb(188, 212, 230);
     margin-left: 20%;
     margin-right: 20%;
 }
